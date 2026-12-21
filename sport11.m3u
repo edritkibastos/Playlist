@@ -1,3 +1,26 @@
+#EXTINF:-1 group-title="SPORT 🏆",EUROSPORT 1
+https://stream8.cinerama.uz/1439/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport 1 HD
+http://178.134.1.158:8081/eurosport/index.m3u8?token=tva.in.ua
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport_1_HD
+http://31.148.5.241:80/Eurosport_1_HD/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport_2_HD
+http://31.148.5.241:80/Eurosport_2_HD/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",EUROSPORT 1
+#EXTINF:-1 group-title="SPORT 🏆",Euro Sport 1 HD 🇫🇷
+http://99.27.51.147:8080/EuroSport/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆", EUROSPORT1-ali3 cz
+#EXTINF:-1 group-title="SPORT 🏆", EUROSPORT2-ali3 cz
+#EXTINF:-1 group-title="TEST-1" tvg-rec="7" timeshift="7",Eurosport 1
+#EXTINF:-1 group-title="TEST-1" tvg-rec="7" timeshift="7",Eurosport 2
+#EXTINF:-1 group-title="LLC G&G-Telecom",Eurosport 1 HD
+#EXTINF:-1 group-title="LLC G&G-Telecom",Eurosport 2 HD
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport 1 HD
+http://31.148.5.241/Eurosport_1_HD/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport 2 HD
+http://31.148.5.241/Eurosport_2_HD/index.m3u8
+#EXTINF:-1 group-title="Армения test🇦🇲",EUROSPORT 1 HD 
+#EXTINF:-1 group-title="Армения test🇦🇲",EUROSPORT 2 HD 
 #EXTINF:-1 CUID="116" number="2" tvg-id="13" tvg-name="13" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Eurosport%201%20HD.png" group-title="Спорт",Eurosport 1
 https://live.uspeh.my/8013/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="166" tvg-name="166" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Eurosport%20HD%20DE.png" group-title="Спорт",Eurosport 1 HD
